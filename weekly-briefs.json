@@ -1,26 +1,26 @@
 {
- "updated": "2026-11-16 16:19 UTC",
- "week": "2026-W47",
+ "updated": "2026-11-30 19:42 UTC",
+ "week": "2026-W49",
  "maritime": {
   "title": "NERAI Maritime Weekly",
   "events": [
-   "FOLLOW-UP - Iran Declares Hormuz 'Never Returns to Pre-War Status'; Three Tankers Hit Mines",
-   "IRGC Claims Drone Attack on US Base in Bahrain; Sirens Sound in Manama",
-   "UK Sanctions Slavneft and Vessels Under Russia Regulations 2019",
-   "Ocean Network Express Returns to Suez as Container Lines Resume Red Sea Transits",
-   "EU Naval Patrol Active in Gulf of Aden as Somali Piracy Rebounds"
+   "CENTCOM Destroys IRGC Mine-Laying Drone Boat; Iran Offers Conditional Two-Day Hormuz Opening",
+   "US Disables Palau-Flagged Vessel Breaching Iran Naval Blockade in Gulf of Oman",
+   "UAE-Owned Cargo Ship Hijacked Then Released in Gulf of Aden Within 24 Hours",
+   "UK Adds New Vessel to Libya Sanctions List Under the Libya (Sanctions) (EU Exit) Regulations 2020",
+   "India Cuts Russian Oil Imports as Middle East Supplies Recover and Freight Volatility Bites"
   ],
-  "summary": "The Strait of Hormuz dominated this week's maritime picture, with multiple tankers struck by mines, Iran publicly declaring the waterway will never return to pre-war status, and IRGC drones targeting a US base in Bahrain — all while US-Iran diplomacy generated just enough noise to suppress an oil-price spike. A UK Russia-sanctions package targeting Slavneft and associated vessels added a compliance dimension, and the gradual return of container lines to the Suez Canal signalled cautious optimism on Red Sea de-escalation that the NERAI data does not yet fully corroborate."
+  "summary": "The Strait of Hormuz dominated this week's maritime picture as Iran's mine-laying campaign intensified, CENTCOM destroyed an IRGC drone boat caught in the act, and US forces disabled another vessel attempting to breach the naval blockade on Iranian ports — while Iran floated a conditional two-day opening proposal on 30 November. A cargo-ship hijacking in the Gulf of Aden, swiftly resolved, signalled that Somali piracy remains opportunistically active even as attention is fixed on Hormuz. Against this backdrop, UNCTAD projected zero global maritime trade growth for 2026, and India's refiners began diversifying away from Russian crude amid freight volatility — two structural shifts with long tails."
  },
  "sanctions": {
   "title": "NERAI Sanctions Weekly",
   "events": [
-   "UK Sanctions Slavneft and Multiple Vessels Under Russia Regulations",
-   "EU Prepares 16th Russia Sanctions Round: 145 Targets Including 50 Banks",
-   "Rubio Declares Economic Pressure Renders Iran Military Strikes Unnecessary",
-   "Canada Announces Reimposition of Iran Sanctions After Decade-Long Gap",
-   "OFAC Sanctions Two Guatemalan DTOs Supporting Sinaloa Cartel and CJNG"
+   "US Iran Shadow-Banking Sanctions Bite as Rial Nears 3mn/USD",
+   "US Navy Disables Commercial Vessel Attempting to Breach Iran Blockade",
+   "Eldridge Agrees to Buy Lukoil International Assets Amid Capitol Hill Uproar",
+   "ICC Annual Assembly Convenes Under Active US Sanctions Against Its Judges",
+   "India Cuts Russian Oil Imports as Middle East Supply Recovers and Refiners Diversify"
   ],
-  "summary": "The week of 10–16 November 2026 was dominated by three intersecting threads: an escalating US economic-pressure campaign against Iran that Secretary Rubio explicitly positioned as a substitute for military strikes, the EU's preparation of a new Russia sanctions round targeting roughly 145 entities including 50 banks, and a fresh UK designation package hitting Russian energy major Slavneft alongside several vessels. Canada's announcement of reimposed Iran sanctions added a secondary multilateral dimension, while EU customs-enforcement watchdog findings underscored the persistent gap between sanctions legislation and on-the-ground compliance."
+  "summary": "This week's sanctions landscape was dominated by escalating US economic pressure on Iran — fresh shadow-banking designations, a naval interdiction of a vessel attempting to breach the blockade, and the rial hitting near 3 million to the dollar — while the ICC's annual assembly convened under the cloud of US sanctions against its judges, and a politically charged US-backed deal for Eldridge to acquire Lukoil's international assets drew sharp bipartisan criticism on Capitol Hill. India's quiet pivot away from Russian crude and Kim Jong Un's announced state visit to Beijing rounded out a week in which enforcement pressure and geopolitical realignment moved in tandem."
  }
 }
