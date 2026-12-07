@@ -1,6 +1,22 @@
 [
   {
     "category": "Risk Alert",
+    "date": "December 7, 2026",
+    "excerpt": "Mexico Confiscate Property reads z +40.0 against its own 48-week baseline (100th percentile since Mar 2025); it passes false-discovery control across all series scanned (q=0.00774).",
+    "published": "2026-12-07",
+    "slug": "2026-12-07-nerai-risk-alert-w49",
+    "title": "NERAI Risk Alert \u2014 W49: Mexico Confiscate Property: unusual reading"
+  },
+  {
+    "category": "Weekly Pulse",
+    "date": "December 7, 2026",
+    "excerpt": "For Week 49 (Nov 30 \u2013 Dec 6, 2026), Yemen leads the NERAI dataset on Military Clash at 21.1/100 (+8.1 WoW). Of 2437 series scanned against their own history, 88 look unusual at the 5% threshold, about the 121.9 expected by chance; 1 pass false-discovery control (q<=0.1, about 0.1 expected false). Most unusual: Mexico Confiscate Property (z +40.0 vs its own baseline, q=0.00774).",
+    "published": "2026-12-07",
+    "slug": "2026-12-07-nerai-weekly-bulletin-w49",
+    "title": "NERAI Weekly Bulletin \u2014 Week 49 (Nov 30 \u2013 Dec 6, 2026)"
+  },
+  {
+    "category": "Risk Alert",
     "date": "November 30, 2026",
     "excerpt": "",
     "published": "2026-11-30",
