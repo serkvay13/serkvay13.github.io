@@ -1,5 +1,13 @@
 [
   {
+    "category": "Deep Dive",
+    "date": "December 11, 2026",
+    "excerpt": "NERAI's energy outlook: Europe gets through this winter on American LNG but ends it with very thin storage. Q1 2027 is peak exposure; Qatari and US supply returns from Q2 and prices ease in our base case. The Baltic is the largest new risk (NERAI Strategic Tension Index 66, Escalation), and sanctions pressure spreads to the refining hubs.",
+    "published": "2026-12-11",
+    "slug": "2026-12-11-lng-energy-outlook-2027",
+    "title": "Global LNG and Energy Markets: Winter 2026/27 and the 2027 Outlook"
+  },
+  {
     "category": "Risk Alert",
     "date": "December 7, 2026",
     "excerpt": "Mexico Confiscate Property reads z +40.0 against its own 48-week baseline (100th percentile since Mar 2025); it passes false-discovery control across all series scanned (q=0.00774).",
