@@ -1,40 +1,23 @@
 {
- "generated": "2026-11-30 19:42 UTC",
+ "generated": "2026-12-15 02:32 UTC",
  "items": [
   {
    "kind": "Maritime",
    "title": "NERAI Maritime Weekly",
-   "week": "2026-W49",
+   "week": "2026-W51",
    "engine": "claude",
-   "url": "/briefs/2026-W49/NERAI_Maritime_Weekly_2026-W49.pdf",
+   "url": "/briefs/2026-W51/NERAI_Maritime_Weekly_2026-W51.pdf",
    "events": [
-    "CENTCOM Destroys IRGC Mine-Laying Drone Boat; Iran Offers Conditional Two-Day Hormuz Opening",
-    "US Disables Palau-Flagged Vessel Breaching Iran Naval Blockade in Gulf of Oman",
-    "UAE-Owned Cargo Ship Hijacked Then Released in Gulf of Aden Within 24 Hours",
-    "UK Adds New Vessel to Libya Sanctions List Under the Libya (Sanctions) (EU Exit) Regulations 2020",
-    "India Cuts Russian Oil Imports as Middle East Supplies Recover and Freight Volatility Bites"
+    "Five Tankers Strike Mines in Strait of Hormuz in Single Incident",
+    "Vessel Attacked Near Oman: Two Indian Crew Missing, Six Rescued",
+    "US Treasury Marks 100 Days of Operation Economic Outcast with New Iran Sanctions",
+    "UK Adds 5 Parties Under Iran Nuclear Sanctions Instrument in Two Separate Register Entries",
+    "Sea of Azov Port Traffic Collapses Under Ukrainian Strikes; Drifting USVs Pose New Hazard"
    ],
-   "summary": "The Strait of Hormuz dominated this week's maritime picture as Iran's mine-laying campaign intensified, CENTCOM destroyed an IRGC drone boat caught in the act, and US forces disabled another vessel attempting to breach the naval blockade on Iranian ports — while Iran floated a conditional two-day opening proposal on 30 November. A cargo-ship hijacking in the Gulf of Aden, swiftly resolved, signalled that Somali piracy remains opportunistically active even as attention is fixed on Hormuz. Against this backdrop, UNCTAD projected zero global maritime trade growth for 2026, and India's refiners began diversifying away from Russian crude amid freight volatility — two structural shifts with long tails.",
+   "summary": "The Strait of Hormuz dominated this week's maritime picture as five tankers struck mines and Iran escalated tanker attacks, pushing Brent crude above USD 101/bbl and intensifying Western sanctions pressure through both US Treasury designations and new UK register entries under Iran nuclear instruments. The Red Sea/Bab el-Mandeb corridor remained under Houthi pressure with strikes reaching deep into Saudi Arabia, while a 20-nation diplomatic grouping formed to address Red Sea safety signals growing multilateral concern. Sea-of-Azov port traffic collapsed under Ukrainian strikes, and a vessel incident near Oman left two Indian crew members missing, underscoring the human cost of the Gulf crisis.",
    "corrections": 0,
-   "bytes": 14377
-  },
-  {
-   "kind": "Sanctions",
-   "title": "NERAI Sanctions Weekly",
-   "week": "2026-W49",
-   "engine": "claude",
-   "url": "/briefs/2026-W49/NERAI_Sanctions_Weekly_2026-W49.pdf",
-   "events": [
-    "US Iran Shadow-Banking Sanctions Bite as Rial Nears 3mn/USD",
-    "US Navy Disables Commercial Vessel Attempting to Breach Iran Blockade",
-    "Eldridge Agrees to Buy Lukoil International Assets Amid Capitol Hill Uproar",
-    "ICC Annual Assembly Convenes Under Active US Sanctions Against Its Judges",
-    "India Cuts Russian Oil Imports as Middle East Supply Recovers and Refiners Diversify"
-   ],
-   "summary": "This week's sanctions landscape was dominated by escalating US economic pressure on Iran — fresh shadow-banking designations, a naval interdiction of a vessel attempting to breach the blockade, and the rial hitting near 3 million to the dollar — while the ICC's annual assembly convened under the cloud of US sanctions against its judges, and a politically charged US-backed deal for Eldridge to acquire Lukoil's international assets drew sharp bipartisan criticism on Capitol Hill. India's quiet pivot away from Russian crude and Kim Jong Un's announced state visit to Beijing rounded out a week in which enforcement pressure and geopolitical realignment moved in tandem.",
-   "corrections": 0,
-   "bytes": 14505
+   "bytes": 14267
   }
  ],
- "week": "2026-W49"
+ "week": "2026-W51"
 }
