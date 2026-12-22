@@ -981,6 +981,19 @@
     .btn-paddle-primary { background: var(--teal); color: #fff; }
     .btn-paddle-outline { background: transparent; color: var(--teal); border: 1.5px solid var(--teal); }
 
+
+    /* ── STRATEGIC PARTNERS ─────────────────────────────── */
+    .sp-wrap { margin-top: 64px; }
+    .sp-title { font-family: 'DM Serif Display', serif; font-size: 1.6rem; font-weight: 400; color: var(--navy); text-align: center; margin-bottom: 8px; }
+    .sp-sub { text-align: center; color: var(--silver); font-size: 0.95rem; margin: 0 auto 28px; max-width: 640px; }
+    .sp-card { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: center; background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 32px; }
+    .sp-logo { display: flex; align-items: center; justify-content: center; }
+    .sp-logo img { max-width: 200px; height: auto; }
+    .sp-tag { font-size: 0.65rem; font-weight: 700; color: var(--teal); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 6px; }
+    .sp-name { font-family: 'DM Serif Display', serif; font-size: 1.3rem; color: var(--navy); margin-bottom: 10px; }
+    .sp-desc { font-size: 0.9rem; color: var(--silver); line-height: 1.7; margin-bottom: 10px; }
+    .sp-links a { color: var(--teal); font-weight: 600; text-decoration: none; margin-right: 18px; font-size: 0.9rem; }
+    @media (max-width: 700px) { .sp-card { grid-template-columns: 1fr; text-align: center; } }
     /* ── PARTNERS ────────────────────────────────────────── */
     #partners {
       background: var(--navy2);
@@ -2415,6 +2428,23 @@
         </a>
       </div>
 
+    </div>
+
+
+    <!-- STRATEGIC PARTNERS -->
+    <div class="sp-wrap" id="strategic-partners">
+      <h3 class="sp-title">Our strategic partners</h3>
+      <p class="sp-sub">Independent firms that bring NERAI intelligence to the decisions their clients face.</p>
+      <div class="sp-card">
+        <div class="sp-logo"><a href="https://www.northbridge-intel.com" target="_blank" rel="noopener"><img src="assets/partners/northbridge-logo.png" alt="Northbridge Strategic Intelligence logo" loading="lazy"></a></div>
+        <div>
+          <div class="sp-tag">Strategic partner · Greece</div>
+          <div class="sp-name">Northbridge Strategic Intelligence</div>
+          <p class="sp-desc">Northbridge Strategic Intelligence is an independent strategic intelligence and advisory company based in Greece. It supports organisations with due diligence, risk assessment, market intelligence and evidence-led analysis to help decision-makers navigate complex business environments.</p>
+          <p class="sp-desc">Through our strategic partnership, Northbridge and NERAI aim to connect independent strategic advisory with specialised geopolitical risk intelligence, helping organisations better understand risk across markets, supply chains and transport corridors.</p>
+          <div class="sp-links"><a href="https://www.northbridge-intel.com" target="_blank" rel="noopener">www.northbridge-intel.com &rarr;</a><a href="/blog/2026-12-22-nerai-northbridge-strategic-partnership/">Read the announcement &rarr;</a></div>
+        </div>
+      </div>
     </div>
 
     <!-- WHY PARTNER WITH NERAI -->
